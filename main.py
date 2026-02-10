@@ -1,2 +1,1 @@
-git add .
-git commit -m "這是我的第一次存檔"
+print("這是我第一個 Python 網站專案")
